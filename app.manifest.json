@@ -31,7 +31,6 @@
       "name": "HspDiningReservation",
       "title": "Dining Reservation",
       "datatableName": "HspDiningReservation",
-      "dataTableName": "HspDiningReservation",
       "domainKey": "HSP",
       "domainName": "Rapider Hospitality Suite",
       "description": "Individual or group dining reservation with time slot, party size, assigned table, dietary allergies, occasion tag, and deposit status.",
@@ -149,7 +148,6 @@
       "name": "HspDiningFloorTable",
       "title": "Dining Floor Table",
       "datatableName": "HspDiningFloorTable",
-      "dataTableName": "HspDiningFloorTable",
       "domainKey": "HSP",
       "domainName": "Rapider Hospitality Suite",
       "description": "Physical or combinable restaurant table with seating capacity, shape, attributes, assigned server, and live course progression status.",
@@ -252,7 +250,6 @@
       "name": "HspWaitlistEntry",
       "title": "Walk-In & Notify Waitlist Entry",
       "datatableName": "HspWaitlistEntry",
-      "dataTableName": "HspWaitlistEntry",
       "domainKey": "HSP",
       "domainName": "Rapider Hospitality Suite",
       "description": "Live walk-in party or Priority Notify cancellation subscriber with AI wait quote, two-way SMS paging status, and grace timer.",
@@ -335,7 +332,6 @@
       "name": "HspDinerProfile",
       "title": "Diner 360 Profile",
       "datatableName": "HspDinerProfile",
-      "dataTableName": "HspDinerProfile",
       "domainKey": "HSP",
       "domainName": "Rapider Hospitality Suite",
       "description": "Operator-owned Diner 360 CRM record storing hospitality auto-tags, severe allergies, table/wine preferences, hotel stay link, and lifetime spend.",
@@ -438,7 +434,6 @@
       "name": "HspDiningExperience",
       "title": "Prepaid Dining Experience",
       "datatableName": "HspDiningExperience",
-      "dataTableName": "HspDiningExperience",
       "domainKey": "HSP",
       "domainName": "Rapider Hospitality Suite",
       "description": "Prepaid tasting menu ticket, sommelier wine pairing dinner, or minimum-spend rooftop cabana package.",
@@ -516,7 +511,6 @@
       "name": "HspDiningZone",
       "title": "Dining Zone",
       "datatableName": "HspDiningZone",
-      "dataTableName": "HspDiningZone",
       "domainKey": "HSP",
       "domainName": "Rapider Hospitality Suite",
       "description": "Physical dining area (Main Dining Room, Chef's Counter, Garden Patio, Bar Lounge, Private Cellar) with weather-pause controls.",
@@ -584,7 +578,6 @@
       "name": "HspDiningShift",
       "title": "Dining Shift & Pacing Template",
       "datatableName": "HspDiningShift",
-      "dataTableName": "HspDiningShift",
       "domainKey": "HSP",
       "domainName": "Rapider Hospitality Suite",
       "description": "Service shift rules defining 15-minute cover caps, party-size turn durations, and deposit/no-show fee policies.",
@@ -672,7 +665,8 @@
       "displayOnMenu": true,
       "order": 1,
       "description": "Real-time dinner shift cover pacing, 15-minute kitchen arrival wave guardrails, RevPASH yield, and VIP/allergy lineup alerts.",
-      "type": "AppPage"
+      "type": "AppPage",
+      "enabled": true
     },
     {
       "name": "Live Floor & Seating Board",
@@ -686,7 +680,8 @@
       "displayOnMenu": true,
       "order": 2,
       "description": "Interactive multi-zone floor table map, server cover rotation balancer, and live party course stage kanban.",
-      "type": "AppPage"
+      "type": "AppPage",
+      "enabled": true
     },
     {
       "name": "Walk-In & Notify Waitlist",
@@ -700,7 +695,8 @@
       "displayOnMenu": true,
       "order": 3,
       "description": "Live walk-in queue with AI wait-minute quotes, two-way SMS table-ready paging, 10-minute grace timers, and Priority Notify slot backfill.",
-      "type": "AppPage"
+      "type": "AppPage",
+      "enabled": true
     },
     {
       "name": "Reservation Book",
@@ -714,7 +710,8 @@
       "displayOnMenu": true,
       "order": 4,
       "description": "Master reservation ledger across shifts, booking channels, table assignments, severe allergy flags, and prepaid deposits.",
-      "type": "AppPage"
+      "type": "AppPage",
+      "enabled": true
     },
     {
       "name": "Diner 360 Guestbook",
@@ -728,7 +725,8 @@
       "displayOnMenu": true,
       "order": 5,
       "description": "Operator-owned hospitality CRM tracking VIP tiers, severe allergies, wine/seating preferences, in-house hotel room links, and per-cover spend.",
-      "type": "AppPage"
+      "type": "AppPage",
+      "enabled": true
     },
     {
       "name": "Prepaid Tickets & Tasting",
@@ -742,7 +740,8 @@
       "displayOnMenu": true,
       "order": 6,
       "description": "Prepaid Chef's Counter tasting tickets, sommelier wine dinners, and minimum-spend rooftop cabanas with live seat inventory.",
-      "type": "AppPage"
+      "type": "AppPage",
+      "enabled": true
     },
     {
       "name": "Floor Plans & Table Combos",
@@ -756,7 +755,8 @@
       "displayOnMenu": true,
       "order": 7,
       "description": "Dining room zones, weather-contingent patio pause controls, physical table inventory, and combinable 6-to-10-top table rules.",
-      "type": "AppPage"
+      "type": "AppPage",
+      "enabled": true
     },
     {
       "name": "Shifts, Pacing & Policies",
@@ -770,7 +770,8 @@
       "displayOnMenu": true,
       "order": 8,
       "description": "15-minute arrival cover caps, party-size turn-time matrices, peak card-hold policies, and GM no-show waiver governance.",
-      "type": "AppPage"
+      "type": "AppPage",
+      "enabled": true
     },
     {
       "name": "Pre-Shift Chit & RevPASH",
@@ -784,7 +785,8 @@
       "displayOnMenu": true,
       "order": 9,
       "description": "Daily kitchen & floor pre-service lineup sheet (VIPs, severe allergies, celebrations) and Revenue Per Available Seat Hour (RevPASH) analytics.",
-      "type": "AppPage"
+      "type": "AppPage",
+      "enabled": true
     },
     {
       "name": "Reservation & Seating 360",
@@ -798,7 +800,8 @@
       "displayOnMenu": false,
       "order": 10,
       "description": "360-degree reservation cockpit with table assignment, allergy banner, deposit hold status, linked POS dining check, and SMS log.",
-      "type": "AppPage"
+      "type": "AppPage",
+      "enabled": true
     },
     {
       "name": "Diner 360 Profile",
@@ -812,7 +815,8 @@
       "displayOnMenu": false,
       "order": 11,
       "description": "Complete guest hospitality profile with dietary allergies, favorite tables and wines, hotel guest badge, and visit spend history.",
-      "type": "AppPage"
+      "type": "AppPage",
+      "enabled": true
     },
     {
       "name": "Book / Edit Reservation",
@@ -826,7 +830,8 @@
       "displayOnMenu": false,
       "order": 12,
       "description": "Host-stand booking drawer with real-time 15-min pacing validation, international phone input, table combinations, and allergy notes.",
-      "type": "AppPage"
+      "type": "AppPage",
+      "enabled": true
     },
     {
       "name": "Add Walk-In / Notify Request",
@@ -840,7 +845,8 @@
       "displayOnMenu": false,
       "order": 13,
       "description": "Fast walk-in and Priority Notify waitlist drawer with grounded AI wait-time quote and SMS paging.",
-      "type": "AppPage"
+      "type": "AppPage",
+      "enabled": true
     }
   ],
   "workflows": [],
@@ -1050,5 +1056,111 @@
     "https://rapider.nyc3.digitaloceanspaces.com/_app_assets/restaurant-reservations-and-table-management/screenshots/reservations.png",
     "https://rapider.nyc3.digitaloceanspaces.com/_app_assets/restaurant-reservations-and-table-management/screenshots/diner-directory.png",
     "https://rapider.nyc3.digitaloceanspaces.com/_app_assets/restaurant-reservations-and-table-management/screenshots/experiences.png"
-  ]
+  ],
+  "developBuild": {
+    "version": "develop",
+    "buildNumber": "1798609745821",
+    "commitMessage": "feat(design-preview): publish Stage 1 UI preview pages for live review (pre-Stage 2 QA)",
+    "commitDate": "2026-12-30T05:48:06Z",
+    "asyncTemplatesSha": "",
+    "pageShas": {
+      "index.html": "bc250983394d95633aee8d908e3131d8643ef529",
+      "pages/dashboard/dashboard.html": "d29936ac3546218941267e845ea84e2cb749eb4a",
+      "pages/diner-detail/diner-detail.html": "c893e50e03acf9bdcdea57afc38668030cc44ccf",
+      "pages/diner-directory/diner-directory.html": "3b83eaabb1a913958626e3be8c5bc46230e26e07",
+      "pages/experiences/experiences.html": "1b36ea7e7c735da71421817b7f302a7df5d5114d",
+      "pages/floor-zones/floor-zones.html": "d86845d634b8c29128d806f245618299d9de3d90",
+      "pages/host-board/host-board.html": "62414741245a82301665125074346396f2b3c3d4",
+      "pages/preshift-analytics/preshift-analytics.html": "72e4f57a8d6a68cc350f7859525942d5aa6344e4",
+      "pages/reservation-detail/reservation-detail.html": "bd3fcae939f98386908b4e46f68b9787944dd6f0",
+      "pages/reservation-drawer/reservation-drawer.html": "7fc08959f9c97cd9e781fb5676105e2a32ef744f",
+      "pages/reservations/reservations.html": "d885996d65c79a0623e346e426b664a1d43ce10f",
+      "pages/shifts-pacing/shifts-pacing.html": "c5bc581f4950fcc06216a6bbe7848e969d930706",
+      "pages/waitlist-drawer/waitlist-drawer.html": "a842292d288f718dbf756c6660433bfd8e68831b",
+      "pages/waitlist/waitlist.html": "fc249a6468f8015f7f2972d930110c8a71364123"
+    },
+    "assetShas": {
+      ".agents/rules/app-data-models.md": "4731dc7d8a4cb908c45a1ebe971a74eb114e3297",
+      ".agents/rules/app-definition.md": "1480d6698ec378dde143554cc934cd1a96ad8c0b",
+      ".agents/rules/app-metadata.md": "d6c0d01a60ad1946daa6431ef932d3c66663f49b",
+      ".agents/rules/app-page-html.md": "f675b409e483595535a4bfb8198ad6361fc0f349",
+      ".agents/rules/app-page.md": "f876707020cc2a2a389b6b5b01e47f8b71926537",
+      ".agents/rules/app-qa-workflow.md": "a57f9576066f2381d70e4da5d9621c6b4121a4fd",
+      ".agents/rules/app-sample-data.md": "085f5ea83197197c728372a60e9d7f4b076b883f",
+      ".agents/rules/qa-passes/pass-01-routing.md": "7eab6906c9304096779528cd4cd3891421d22b45",
+      ".agents/rules/qa-passes/pass-02-swr.md": "0f3523edc2e4dbefdeed771d2b60cc68fa653793",
+      ".agents/rules/qa-passes/pass-03-data-models.md": "29cd7b5858727e442a3a76c75b9130e781550ddc",
+      ".agents/rules/qa-passes/pass-04-modals.md": "d1ddacfb8019f37fc954f7ca3fdfd3b5562abbe2",
+      ".agents/rules/qa-passes/pass-05-drawers.md": "d228c52e6ccc8aafedfd060b9813c37989d6c272",
+      ".agents/rules/qa-passes/pass-06-responsive.md": "b70f1c866bb63b999ac30d3bddec9f48e229180f",
+      ".agents/rules/qa-passes/pass-07-themes.md": "3a251a8a24596ad792d8832117109d44434c662f",
+      ".agents/rules/qa-passes/pass-08-notifications.md": "dba3b8bda7fc51962875df0cd9c4371eb44360b2",
+      ".agents/rules/qa-passes/pass-09-payloads.md": "40cc4b8c4c7d20373c977d77898ab7c5885b157a",
+      ".agents/rules/qa-passes/pass-10-components.md": "69d11aba4824432be812ec20205ec974b2456bff",
+      ".agents/rules/qa-passes/pass-11-e2e-expectations.md": "0440f4464e79438b2185c654c2a40381c1a869fc",
+      ".agents/rules/qa-passes/pass-12-asset-externalization.md": "3d3884916d6332b1e8fc75ed34dfc1c02c7fd820",
+      ".agents/rules/qa-passes/pass-13-manifest-sync.md": "368fdb29dfde4bb65ce94f0db044f3392467c7e9",
+      ".agents/rules/qa-passes/pass-14-ui-states.md": "4ee89a8287806972922acee628b08c7b6fcd2838",
+      ".agents/rules/qa-passes/pass-15-security.md": "55c8ec9444c503e2451ecf3327b496d1a188a769",
+      ".agents/rules/qa-passes/pass-16-accessibility.md": "b6e692cb5787217c84a5b75db7c27595ef31757b",
+      ".agents/rules/qa-passes/pass-17-input-formatting.md": "87102dff8a1b81022229e264827510e3903d59ee",
+      ".agents/rules/qa-passes/pass-18-kanban-list-views.md": "1b6d0ccc18c3f7fb5cf8d163a58df30abb44b010",
+      ".agents/rules/qa-passes/pass-19-ui-best-practices.md": "e1f56c6e8569bac8c2be634e48febb2ae101b9e3",
+      ".agents/rules/qa-passes/pass-20-search-filters.md": "dd9b64cf122ac5b2594bf4847e0a0848e8f3dfc3",
+      ".agents/rules/qa-passes/pass-21-collapsible-suite-sidebar.md": "c1d7bbe00b914763768854db01b1208077070cf9",
+      ".agents/rules/qa-passes/pass-22-domain-fidelity-anti-clone.md": "1b3f04326b6b29dde7bab4e99ff36bb556d107ec",
+      ".agents/rules/suite-sidebar-navigation.md": "b2b03ae4b0927dc68c7b675b0792c8e9fa98e0c8",
+      ".agents/skills/rapider-design-guided-page-evolution/SKILL.md": "ce9a619ad06ad68306ccebc9e2f7605d226eb9f5",
+      ".agents/skills/rapider-design-guided-page-evolution/references/design-token-and-component-mapping.md": "c1a9db7d2e923237aac2200f82f31fa7aa6e8667",
+      ".agents/skills/rapider-modern-saas-page-craft/SKILL.md": "51d2ab20f74fe4c76282b49672b8828bccd841e2",
+      ".cursorrules": "21b52e50933ef5f3ef85802f76bdd971a8b2e25f",
+      ".windsurfrules": "21b52e50933ef5f3ef85802f76bdd971a8b2e25f",
+      "AGENTS.md": "5afedee2ee4b500ec10aa4a07fcefdb242c7383d",
+      "README.md": "9a371b3378a28e331de5e296617dc2cf450dfaa1",
+      "agent_prompts.md": "6afa8f92079f0ba2b65b0067b76d20b7e6460275",
+      "app.build.json": "04d648049655ff47d4cdece3609dada66a4d83c7",
+      "app.build.schema.json": "40e00b3bd74cd88076ce9c01f9a297720484f8cc",
+      "app.manifest.json": "8ebb7b1925ada299fc0ac98215f8aac7159a5cf7",
+      "assets/themes/rapider-design-system.css": "15b5659253050a3f26bd8c88d7c6095d98607ce9",
+      "assets/themes/rapider-tailwind-theme.css": "0a8822d897677ae06e6c8721e421d9b51ac05a41",
+      "assets/themes/theme-amber-gold.css": "b0492379a51be217da88eb734536f43a69b6b65b",
+      "assets/themes/theme-crimson-rose.css": "ec0f75893ba42c65e45e06e151560c93581f6adc",
+      "assets/themes/theme-default.css": "7133935dc6d476f2d02b40dee887d4dbe0096a39",
+      "assets/themes/theme-emerald-ledger.css": "116ce78ee1ca47803f5676c4051e07100c54b9df",
+      "assets/themes/theme-graphite-minimal.css": "505813063647fbbf21b9c046d45349e6ee30b99b",
+      "assets/themes/theme-nordic-cyan.css": "5d44b0bb1c69c77d33fc1a98adbf7d494e8b474a",
+      "assets/themes/theme-obsidian-compact.css": "eecb44185e6e651bae600bf248299b01ceca770e",
+      "assets/themes/theme-plum-berry.css": "b636487e05efebb3e68d34e336dbfb3ceffd5543",
+      "assets/themes/theme-sage-botanical.css": "ce8eee178b69c49bdb12e9e2007909d4e49bafc3",
+      "assets/themes/theme-sapphire-trust.css": "7af40925095db3efd0894638006219fc28398a87",
+      "assets/themes/theme-teal-horizon.css": "465ba6a6127f7295bbaaba0645f3e2785654a78f",
+      "assets/themes/theme-terracotta-warm.css": "aa912d34fcd6efa35f16bda47eac3c4ac6d12f86",
+      "assets/themes/themes.json": "bcf114076d3bb3bbdf67ce8ebefde15a00c1e400",
+      "index.html": "bc250983394d95633aee8d908e3131d8643ef529",
+      "pages/dashboard/dashboard.html": "d29936ac3546218941267e845ea84e2cb749eb4a",
+      "pages/diner-detail/diner-detail.html": "c893e50e03acf9bdcdea57afc38668030cc44ccf",
+      "pages/diner-directory/diner-directory.html": "3b83eaabb1a913958626e3be8c5bc46230e26e07",
+      "pages/experiences/experiences.html": "1b36ea7e7c735da71421817b7f302a7df5d5114d",
+      "pages/floor-zones/floor-zones.html": "d86845d634b8c29128d806f245618299d9de3d90",
+      "pages/host-board/host-board.html": "62414741245a82301665125074346396f2b3c3d4",
+      "pages/preshift-analytics/preshift-analytics.html": "72e4f57a8d6a68cc350f7859525942d5aa6344e4",
+      "pages/reservation-detail/reservation-detail.html": "bd3fcae939f98386908b4e46f68b9787944dd6f0",
+      "pages/reservation-drawer/reservation-drawer.html": "7fc08959f9c97cd9e781fb5676105e2a32ef744f",
+      "pages/reservations/reservations.html": "d885996d65c79a0623e346e426b664a1d43ce10f",
+      "pages/shifts-pacing/shifts-pacing.html": "c5bc581f4950fcc06216a6bbe7848e969d930706",
+      "pages/waitlist-drawer/waitlist-drawer.html": "a842292d288f718dbf756c6660433bfd8e68831b",
+      "pages/waitlist/waitlist.html": "fc249a6468f8015f7f2972d930110c8a71364123",
+      "rapider-idea-request.md": "de0e57661d769d1f7d9694e5b6c8e1b2d8f3e60c",
+      "rapider-sow.md": "de0e57661d769d1f7d9694e5b6c8e1b2d8f3e60c",
+      "run-sync.sh": "d56c51f081a4bfced00a2db8801a9613fb009e24",
+      "sample-data.json": "bb03ed901116a60070fb6858e98b38d295c18a3d",
+      "update-ai-rules.sh": "1b1f313eb61a7b98e29e44b59d99f00e82a33b4d"
+    },
+    "manifestUrl": "https://rapider.nyc3.cdn.digitaloceanspaces.com/app/0c8a50f2-9807-4e4f-8a54-697a14517d22/develop/manifest.json?b=1798609745821",
+    "rawManifestUrl": "https://rapider.nyc3.cdn.digitaloceanspaces.com/app/0c8a50f2-9807-4e4f-8a54-697a14517d22/develop/manifest.json",
+    "schemaBundleUrl": "https://rapider.nyc3.cdn.digitaloceanspaces.com/app/0c8a50f2-9807-4e4f-8a54-697a14517d22/develop/schema-bundle.json?b=1798609745821",
+    "updatedAt": "2026-12-30T05:49:11.513Z",
+    "pagesCount": 13,
+    "dataModelsUpdatedAt": "2026-12-30T05:49:14.073Z"
+  }
 }
